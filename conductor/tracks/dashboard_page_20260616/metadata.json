@@ -1,0 +1,8 @@
+{
+  "track_id": "dashboard_page_20260616",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-06-16T18:22:00Z",
+  "updated_at": "2026-06-16T18:22:00Z",
+  "description": "implemente la page dashboard . elle doit etre identique a @[stitch/html/main_dashboard_overview.html] et accessible directement apres le login"
+}
