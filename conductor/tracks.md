@@ -22,6 +22,3 @@
 - [~] **Track: move the projectpage form /dashboard to /projects**
 *Link: [./tracks/move_projects_20260616/](./tracks/move_projects_20260616/)*
 ---
-
-- [x] **Track: implemente la page dashboard . elle doit etre identique a @[stitch/html/main_dashboard_overview.html] et accessible directement apres le login**
-*Link: [./tracks/dashboard_page_20260616/](./tracks/dashboard_page_20260616/)*
