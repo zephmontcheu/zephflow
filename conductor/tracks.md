@@ -17,4 +17,8 @@
 - [x] **Track: implement a toggle to switch from light to dark modus**
 *Link: [./tracks/theme_toggle_20260616/](./tracks/theme_toggle_20260616/)*
 
+---
+
+- [ ] **Track: the dashboard page doesnt look right there some problem with the UI and the layout**
+*Link: [./tracks/fix_dashboard_layout_20260616/](./tracks/fix_dashboard_layout_20260616/)*
 

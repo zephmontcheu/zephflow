@@ -1,0 +1,8 @@
+{
+  "track_id": "fix_dashboard_layout_20260616",
+  "type": "bug",
+  "status": "new",
+  "created_at": "2026-06-16T16:38:00Z",
+  "updated_at": "2026-06-16T16:38:00Z",
+  "description": "the dashboard page doesnt look right there some problem with the UI and the layout"
+}
