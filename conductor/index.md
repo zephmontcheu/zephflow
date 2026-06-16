@@ -18,5 +18,5 @@
 
 ---
 
-- [ ] **Track: implement the landing page**
+- [x] **Track: implement the landing page**
 *Link: [./tracks/landing_page_20260616/](./tracks/landing_page_20260616/)*
