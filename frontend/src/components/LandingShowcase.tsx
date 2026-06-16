@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 
 export function LandingShowcase() {
   return (
@@ -22,7 +23,7 @@ export function LandingShowcase() {
             </button>
           </div>
           <div className="relative rounded-3xl overflow-hidden aspect-square shadow-lg">
-            <img alt="Colorful 3D abstract art" className="w-full h-full object-cover" src="/images/zephflow_landing_page_with_demo.png" />
+            <Image alt="Colorful 3D abstract art" className="w-full h-full object-cover" src="/images/zephflow_landing_page_with_demo.png" width={500} height={500} />
           </div>
         </div>
       </div>

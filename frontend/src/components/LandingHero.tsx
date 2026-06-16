@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 
 export function LandingHero() {
   return (
@@ -25,7 +26,7 @@ export function LandingHero() {
       <div className="relative w-full max-w-5xl mx-auto">
         <div className="absolute -inset-1 bg-gradient-to-r from-electric-aura-start to-electric-aura-end opacity-20 blur-xl rounded-[2.5rem]"></div>
         <div className="glass-card rounded-4xl p-2 relative overflow-hidden aspect-video">
-          <img alt="Abstract digital dashboard interface showing creative workflows" className="w-full h-full object-cover rounded-3xl" src="/images/zephflow_desktop_workspace.png" />
+          <Image alt="Abstract digital dashboard interface showing creative workflows" className="w-full h-full object-cover rounded-3xl" src="/images/zephflow_desktop_workspace.png" width={1024} height={576} />
         </div>
       </div>
     </section>

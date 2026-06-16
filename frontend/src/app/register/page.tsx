@@ -1,7 +1,6 @@
 'use client'
 
 import { useState } from 'react'
-import { useRouter } from 'next/navigation'
 import { createClient } from '@/utils/supabase/client'
 import { Mail, Lock, User, Building, ArrowRight, Eye, EyeOff } from 'lucide-react'
 import Link from 'next/link'
