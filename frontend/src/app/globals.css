@@ -1,5 +1,6 @@
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@custom-variant dark (&:is(.dark *));
 
 @theme {
   --color-electric-aura-start: #2A81FF;
@@ -9,21 +10,45 @@
   --color-sunset-vibe-start: #F97316;
   --color-sunset-vibe-end: #EC4899;
 
-  --color-background: #030304;
-  --color-surface: #0a0a0c;
-  --color-surface-container: rgba(255, 255, 255, 0.05);
-  --color-glass-border: rgba(255, 255, 255, 0.1);
-  --color-primary: #ffffff;
-  --color-on-surface: #ffffff;
-  --color-on-surface-variant: #a1a1aa;
-  --color-muted-slate: #6B7280;
-  --color-outline-variant: #27272a;
+  --color-background: var(--bg-main);
+  --color-surface: var(--bg-surface);
+  --color-surface-container: var(--bg-surface-container);
+  --color-glass-border: var(--border-glass);
+  --color-primary: var(--text-primary);
+  --color-on-surface: var(--text-primary);
+  --color-on-surface-variant: var(--text-secondary);
+  --color-muted-slate: var(--text-muted);
+  --color-outline-variant: var(--border-outline);
 
   --font-inter: "Inter", sans-serif;
   --font-sans: var(--font-inter);
 }
 
 :root {
+  /* Light mode variables */
+  --bg-main: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-surface-container: rgba(0, 0, 0, 0.03);
+  --border-glass: rgba(0, 0, 0, 0.1);
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --border-outline: #e2e8f0;
+
+  color-scheme: light;
+}
+
+.dark {
+  /* Dark mode variables */
+  --bg-main: #030304;
+  --bg-surface: #0a0a0c;
+  --bg-surface-container: rgba(255, 255, 255, 0.05);
+  --border-glass: rgba(255, 255, 255, 0.1);
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1aa;
+  --text-muted: #6B7280;
+  --border-outline: #27272a;
+
   color-scheme: dark;
 }
 
@@ -34,14 +59,14 @@ body {
 }
 
 .bg-glass-modal {
-  background-color: rgba(255, 255, 255, 0.03);
+  background-color: var(--bg-surface-container);
   backdrop-filter: blur(30px);
   -webkit-backdrop-filter: blur(30px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border-glass);
 }
 
 .shadow-ambient {
-  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255,255,255,0.05) inset;
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.5), 0 0 0 1px var(--border-glass) inset;
 }
 
 .input-focus-glow:focus {

@@ -2,6 +2,8 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 
+import { ThemeToggle } from "@/components/ThemeToggle";
+
 export function LandingHeader() {
   return (
     <nav className="fixed top-0 left-0 w-full z-50 bg-glass-surface/70 dark:bg-landing-surface-container/70 backdrop-blur-md border-b border-glass-border dark:border-landing-outline-variant/20 shadow-sm">
@@ -18,9 +20,10 @@ export function LandingHeader() {
           <Link href="#community" className="text-landing-secondary dark:text-landing-secondary-fixed-dim hover:text-landing-primary dark:hover:text-landing-primary-fixed hover:opacity-80 transition-opacity duration-300">Community</Link>
         </div>
         <div className="flex items-center space-x-md">
-          <button className="font-body-md text-body-md font-medium text-landing-primary dark:text-landing-primary-fixed hover:opacity-80 transition-opacity duration-300 active:scale-95 transition-transform duration-200 bg-landing-surface-container py-2 px-4 rounded-full border border-glass-border">
+          <ThemeToggle />
+          <Link href="/login" className="bg-gradient-electric text-white py-2 px-6 rounded-full font-body-md text-body-md font-semibold hover:opacity-90 transition-opacity shadow-[0_4px_16px_-4px_rgba(42,129,255,0.4)] active:scale-95 transition-transform duration-200">
             Sign In
-          </button>
+          </Link>
         </div>
       </div>
     </nav>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Register - Zephflow</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#e4e2e4",
+                        "sunset-vibe-end": "#EC4899",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#ebe0de",
+                        "on-primary": "#ffffff",
+                        "glass-surface": "rgba(255, 255, 255, 0.7)",
+                        "primary-container": "#1d1d1f",
+                        "tertiary-fixed-dim": "#cec4c2",
+                        "on-tertiary-fixed": "#1f1a19",
+                        "secondary-container": "#e0e0dc",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f7f3f2",
+                        "secondary-fixed": "#e3e2df",
+                        "on-tertiary-container": "#8c8382",
+                        "inverse-on-surface": "#f4f0ef",
+                        "outline-variant": "#c7c6ca",
+                        "muted-slate": "#6B7280",
+                        "electric-aura-start": "#2A81FF",
+                        "emerald-pulse-start": "#10B981",
+                        "surface-tint": "#5f5e60",
+                        "surface": "#fdf8f8",
+                        "surface-variant": "#e5e2e1",
+                        "on-error": "#ffffff",
+                        "electric-aura-end": "#A855F7",
+                        "on-surface-variant": "#46464a",
+                        "on-background": "#1c1b1b",
+                        "background": "#fdf8f8",
+                        "primary": "#030304",
+                        "tertiary": "#040302",
+                        "surface-bright": "#fdf8f8",
+                        "on-primary-fixed-variant": "#474649",
+                        "surface-dim": "#ddd9d9",
+                        "surface-container": "#f1edec",
+                        "on-secondary-fixed-variant": "#464744",
+                        "inverse-primary": "#c8c6c8",
+                        "secondary-fixed-dim": "#c7c7c3",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#e5e2e1",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#211c1b",
+                        "on-primary-container": "#868587",
+                        "surface-container-high": "#ebe7e7",
+                        "primary-fixed-dim": "#c8c6c8",
+                        "on-secondary-container": "#626360",
+                        "inverse-surface": "#313030",
+                        "glass-border": "rgba(255, 255, 255, 0.4)",
+                        "sunset-vibe-start": "#F97316",
+                        "on-surface": "#1c1b1b",
+                        "secondary": "#5e5f5c",
+                        "on-secondary-fixed": "#1b1c1a",
+                        "emerald-pulse-end": "#14B8A6",
+                        "on-tertiary-fixed-variant": "#4c4544",
+                        "on-primary-fixed": "#1b1b1d",
+                        "outline": "#77767b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "card": "48px",
+                        "input": "16px"
+                    },
+                    "spacing": {
+                        "xl": "64px",
+                        "md": "24px",
+                        "lg": "40px",
+                        "base": "8px",
+                        "container-max": "1200px",
+                        "xs": "4px",
+                        "sm": "12px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "display-mobile": ["Inter"],
+                        "display": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "caption": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", { "lineHeight": "1.3", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-mobile": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                        "display": ["80px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+                        "caption": ["13px", { "lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "-0.01em", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 0.5px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 20px 40px rgba(29, 29, 31, 0.05);
+        }
+        
+        .gradient-electric-aura {
+            background: linear-gradient(135deg, #2A81FF 0%, #A855F7 100%);
+        }
+
+        .text-gradient-electric {
+            background: linear-gradient(135deg, #2A81FF 0%, #A855F7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .gradient-emerald-pulse {
+            background: linear-gradient(135deg, #10B981 0%, #14B8A6 100%);
+        }
+
+        .input-glass {
+            background-color: rgba(250, 249, 245, 0.5);
+            transition: all 0.3s ease;
+        }
+
+        .input-glass:focus-within {
+            box-shadow: 0 0 0 2px transparent, 0 0 15px rgba(42, 129, 255, 0.2);
+            border-image: linear-gradient(135deg, #2A81FF, #A855F7) 1;
+            border-image-slice: 1;
+            border-radius: 0; /* Fallback for border-image */
+        }
+        
+        /* Simulating the border radius focus state smoothly */
+        .input-wrapper {
+            position: relative;
+            border-radius: 16px;
+            padding: 1px;
+            background: transparent;
+            transition: all 0.3s ease;
+        }
+        
+        .input-wrapper:focus-within {
+            background: linear-gradient(135deg, #2A81FF, #A855F7);
+            box-shadow: 0 0 15px rgba(42, 129, 255, 0.2);
+        }
+        
+        .input-inner {
+            border-radius: 15px; /* Slightly less than wrapper to fit inside */
+            background-color: #fdf8f8; /* Matching the background almost */
+        }
+    </style>
+</head>
+<body class="bg-surface min-h-screen flex items-center justify-center p-md overflow-hidden relative selection:bg-electric-aura-start selection:text-white">
+<!-- Ambient Background Elements -->
+<div class="absolute top-[-10%] left-[-5%] w-[40vw] h-[40vw] rounded-full bg-electric-aura-start/5 blur-[120px] pointer-events-none"></div>
+<div class="absolute bottom-[-10%] right-[-5%] w-[35vw] h-[35vw] rounded-full bg-emerald-pulse-start/5 blur-[100px] pointer-events-none"></div>
+<main class="w-full max-w-[480px] relative z-10">
+<!-- Registration Card -->
+<div class="glass-panel rounded-[48px] p-lg sm:p-[48px] flex flex-col gap-md relative overflow-hidden">
+<!-- Subtle accent bar -->
+<div class="absolute top-0 left-0 w-full h-1 gradient-emerald-pulse opacity-80"></div>
+<!-- Header -->
+<div class="text-center mb-sm">
+<h1 class="font-headline-md text-headline-md text-primary mb-xs">Join <span class="text-gradient-electric">Zephflow</span></h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Autonomous intelligence awaits.</p>
+</div>
+<!-- Registration Form -->
+<form action="#" class="flex flex-col gap-sm" method="POST" onsubmit="event.preventDefault(); document.getElementById('success-state').classList.remove('hidden'); this.classList.add('hidden');">
+<!-- Full Name -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-caps text-label-caps text-muted-slate uppercase tracking-wider ml-sm" for="fullName">Full Name</label>
+<div class="input-wrapper">
+<div class="input-inner flex items-center px-sm py-[14px] bg-white/80">
+<span class="material-symbols-outlined text-muted-slate mr-sm" style="font-variation-settings: 'FILL' 0;">person</span>
+<input class="w-full bg-transparent border-none outline-none font-body-md text-body-md text-primary placeholder:text-muted-slate/60 p-0 focus:ring-0" id="fullName" name="fullName" placeholder="Jane Doe" required="" type="text"/>
+</div>
+</div>
+</div>
+<!-- Email -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-caps text-label-caps text-muted-slate uppercase tracking-wider ml-sm" for="email">Work Email</label>
+<div class="input-wrapper">
+<div class="input-inner flex items-center px-sm py-[14px] bg-white/80">
+<span class="material-symbols-outlined text-muted-slate mr-sm" style="font-variation-settings: 'FILL' 0;">mail</span>
+<input class="w-full bg-transparent border-none outline-none font-body-md text-body-md text-primary placeholder:text-muted-slate/60 p-0 focus:ring-0" id="email" name="email" placeholder="jane@company.com" required="" type="email"/>
+</div>
+</div>
+</div>
+<!-- Company (Optional) -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-caps text-label-caps text-muted-slate uppercase tracking-wider ml-sm flex justify-between" for="company">
+<span>Company</span>
+<span class="text-muted-slate/50 normal-case tracking-normal">Optional</span>
+</label>
+<div class="input-wrapper">
+<div class="input-inner flex items-center px-sm py-[14px] bg-white/80">
+<span class="material-symbols-outlined text-muted-slate mr-sm" style="font-variation-settings: 'FILL' 0;">domain</span>
+<input class="w-full bg-transparent border-none outline-none font-body-md text-body-md text-primary placeholder:text-muted-slate/60 p-0 focus:ring-0" id="company" name="company" placeholder="Acme Inc." type="text"/>
+</div>
+</div>
+</div>
+<!-- Password -->
+<div class="flex flex-col gap-xs mb-sm">
+<label class="font-label-caps text-label-caps text-muted-slate uppercase tracking-wider ml-sm" for="password">Password</label>
+<div class="input-wrapper">
+<div class="input-inner flex items-center px-sm py-[14px] bg-white/80">
+<span class="material-symbols-outlined text-muted-slate mr-sm" style="font-variation-settings: 'FILL' 0;">lock</span>
+<input class="w-full bg-transparent border-none outline-none font-body-md text-body-md text-primary placeholder:text-muted-slate/60 p-0 focus:ring-0" id="password" name="password" placeholder="••••••••" required="" type="password"/>
+<button class="text-muted-slate hover:text-primary transition-colors focus:outline-none ml-xs" onclick="const p=document.getElementById('password'); p.type=p.type==='password'?'text':'password'; this.querySelector('span').textContent=p.type==='password'?'visibility':'visibility_off';" type="button">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Submit Button -->
+<button class="gradient-electric-aura text-white font-body-md text-body-md font-semibold py-[16px] px-md rounded-full shadow-[0_8px_20px_rgba(42,129,255,0.25)] hover:shadow-[0_12px_24px_rgba(42,129,255,0.35)] hover:scale-[1.02] transition-all duration-300 flex items-center justify-center gap-sm mt-xs" type="submit">
+                    Create Account
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">arrow_forward</span>
+</button>
+<p class="font-caption text-caption text-center text-muted-slate mt-xs">
+                    By creating an account, you agree to our <a class="text-primary hover:text-electric-aura-start underline decoration-muted-slate/30 underline-offset-2 transition-colors" href="#">Terms of Service</a>.
+                </p>
+</form>
+<!-- Success State (Hidden initially) -->
+<div class="hidden flex flex-col items-center justify-center py-lg text-center gap-md" id="success-state">
+<div class="w-20 h-20 rounded-full gradient-emerald-pulse flex items-center justify-center shadow-[0_8px_20px_rgba(16,185,129,0.3)] mb-sm">
+<span class="material-symbols-outlined text-white text-[40px]" style="font-variation-settings: 'FILL' 0;">check</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary">Check your email</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[280px]">
+                    We've sent a verification link to your inbox. Click it to activate your account.
+                </p>
+<button class="mt-sm text-electric-aura-start font-body-md text-body-md font-medium hover:underline underline-offset-4" onclick="document.getElementById('success-state').classList.add('hidden'); document.querySelector('form').classList.remove('hidden');">
+                    Back to registration
+                </button>
+</div>
+<!-- Footer Link -->
+<div class="mt-md pt-md border-t border-glass-border text-center">
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Already have an account? 
+                    <a class="text-primary font-semibold hover:text-electric-aura-start transition-colors ml-xs" href="#">Log in</a>
+</p>
+</div>
+</div>
+</main>
+</body></html>
