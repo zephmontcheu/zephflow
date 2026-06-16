@@ -22,3 +22,7 @@
 - [x] **Track: the dashboard page doesnt look right there some problem with the UI and the layout**
 *Link: [./tracks/archive/fix_dashboard_layout_20260616/](./tracks/archive/fix_dashboard_layout_20260616/)*
 
+---
+
+- [ ] **Track: the theme toggle button should only to switch form dark-light and light-dark**
+*Link: [./tracks/binary_theme_toggle_20260616/](./tracks/binary_theme_toggle_20260616/)*

@@ -1,0 +1,8 @@
+{
+  "track_id": "binary_theme_toggle_20260616",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-06-16T18:57:35Z",
+  "updated_at": "2026-06-16T18:57:35Z",
+  "description": "the theme toggle button should only to switch form dark-light and light-dark"
+}
