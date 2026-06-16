@@ -4,10 +4,15 @@
 
 
 
-- [~] **Track: implement the dashboard page after sucessful login**
+- [x] **Track: implement the dashboard page after sucessful login**
 *Link: [./tracks/dashboard_projects_20260616/](./tracks/dashboard_projects_20260616/)*
 
 ---
 
-- [ ] **Track: implement the page to create a project**
+- [~] **Track: implement the page to create a project**
 *Link: [./tracks/create_project_20260616/](./tracks/create_project_20260616/)*
+
+---
+
+- [ ] **Track: implement a toggle to switch from light to dark modus**
+*Link: [./tracks/theme_toggle_20260616/](./tracks/theme_toggle_20260616/)*
