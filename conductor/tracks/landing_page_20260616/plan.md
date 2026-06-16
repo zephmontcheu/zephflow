@@ -21,3 +21,6 @@
 - [ ] Task: Run local linters and ensure successful build.
 - [ ] Task: Trigger Agent Review - Security/Quality and Specification Validator (per `workflow.md`).
 - [ ] Task: Request Human-in-the-Loop approval via UI (per `workflow.md`).
+
+## Phase 5: Review Fixes
+- [x] Task: Apply review suggestions b4c4cbb
