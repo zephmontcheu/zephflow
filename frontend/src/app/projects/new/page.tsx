@@ -17,7 +17,7 @@ export default function CreateProjectPage() {
     setIsSubmitting(true);
     try {
       await createProject(name, description, taskDefinition);
-      router.push("/dashboard"); 
+      router.push("/projects"); 
     } catch (e) {
       console.error(e);
     } finally {

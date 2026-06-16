@@ -93,7 +93,7 @@ describe('CreateProjectPage', () => {
       });
     });
 
-    it('navigates to /dashboard on successful submission', async () => {
+    it('navigates to /projects on successful submission', async () => {
       const user = userEvent.setup();
       render(<CreateProjectPage />);
       await user.type(screen.getByPlaceholderText(/e\.g\. data pipeline refactor/i), 'Pipeline X');
@@ -101,7 +101,7 @@ describe('CreateProjectPage', () => {
       await user.click(screen.getByRole('button', { name: /start/i }));
 
       await waitFor(() => {
-        expect(mockPush).toHaveBeenCalledWith('/dashboard');
+        expect(mockPush).toHaveBeenCalledWith('/projects');
       });
     });
 
