@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@config "../../tailwind.config.ts";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -93,4 +94,21 @@ body {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+}
+
+.gradient-text-electric {
+  background: linear-gradient(to right, var(--color-electric-aura-start), var(--color-electric-aura-end));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-bg-electric {
+  background: linear-gradient(to right, var(--color-electric-aura-start), var(--color-electric-aura-end));
+}
+
+.glass-panel {
+  background-color: var(--color-glass-surface, rgba(255, 255, 255, 0.7));
+  backdrop-filter: blur(30px);
+  border: 0.5px solid var(--color-glass-border, rgba(255, 255, 255, 0.4));
+  box-shadow: 0 4px 30px rgba(29, 29, 31, 0.05);
 }

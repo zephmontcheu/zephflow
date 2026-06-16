@@ -1,8 +1,22 @@
+"use client";
+
 import React from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Folder, Users, Network, Cloud, BarChart2, Settings, Stethoscope, LayoutDashboard } from "lucide-react";
 
+const navItems = [
+  { name: "Dashboard", href: "/dashboard", icon: LayoutDashboard, exact: true },
+  { name: "Projects", href: "/projects", icon: Folder, exact: false },
+  { name: "Agents", href: "#", icon: Users, exact: false },
+  { name: "Workflow", href: "#", icon: Network, exact: false },
+  { name: "Cloud", href: "#", icon: Cloud, exact: false },
+  { name: "Usage", href: "#", icon: BarChart2, exact: false },
+];
+
 export default function Sidebar() {
+  const pathname = usePathname();
+
   return (
     <aside className="w-[280px] h-full flex-shrink-0 flex flex-col justify-between py-10 px-6 border-r border-outline-variant/30 bg-surface z-20 relative">
       {/* Logo */}
@@ -13,35 +27,29 @@ export default function Sidebar() {
           </div>
           <span className="text-2xl font-bold tracking-tight">Zephflow</span>
         </div>
-        
+
         {/* Navigation Links */}
-        <nav className="space-y-3">
-          <Link href="/dashboard" className="flex items-center gap-3 px-3 py-3 rounded-lg text-muted-slate hover:text-primary hover:bg-surface-container transition-colors">
-            <LayoutDashboard className="w-5 h-5" />
-            Dashboard
-          </Link>
-          <Link href="/projects" className="flex items-center gap-3 px-3 py-3 rounded-lg text-primary bg-white/5 font-medium relative overflow-hidden group">
-            <div className="absolute inset-0 bg-white/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-            <div className="absolute left-0 top-1/2 -translate-y-1/2 w-1 h-8 rounded-r-full btn-gradient-aura"></div>
-            <Folder className="w-5 h-5" />
-            Projects
-          </Link>
-          <Link href="#" className="flex items-center gap-3 px-3 py-3 rounded-lg text-muted-slate hover:text-primary hover:bg-surface-container transition-colors">
-            <Users className="w-5 h-5" />
-            Agents
-          </Link>
-          <Link href="#" className="flex items-center gap-3 px-3 py-3 rounded-lg text-muted-slate hover:text-primary hover:bg-surface-container transition-colors">
-            <Network className="w-5 h-5" />
-            Workflow
-          </Link>
-          <Link href="#" className="flex items-center gap-3 px-3 py-3 rounded-lg text-muted-slate hover:text-primary hover:bg-surface-container transition-colors">
-            <Cloud className="w-5 h-5" />
-            Cloud
-          </Link>
-          <Link href="#" className="flex items-center gap-3 px-3 py-3 rounded-lg text-muted-slate hover:text-primary hover:bg-surface-container transition-colors">
-            <BarChart2 className="w-5 h-5" />
-            Usage
-          </Link>
+        <nav className="space-y-1">
+          {navItems.map(({ name, href, icon: Icon, exact }) => {
+            const isActive = exact ? pathname === href : pathname.startsWith(href);
+            return (
+              <Link
+                key={name}
+                href={href}
+                className={`flex items-center gap-3 px-3 py-3 rounded-lg transition-colors relative overflow-hidden group ${
+                  isActive
+                    ? "text-primary bg-white/5 font-medium"
+                    : "text-muted-slate hover:text-primary hover:bg-surface-container"
+                }`}
+              >
+                {isActive && (
+                  <div className="absolute left-0 top-1/2 -translate-y-1/2 w-1 h-8 rounded-r-full btn-gradient-aura" />
+                )}
+                <Icon className="w-5 h-5" />
+                {name}
+              </Link>
+            );
+          })}
         </nav>
       </div>
 
@@ -51,7 +59,7 @@ export default function Sidebar() {
           <Settings className="w-5 h-5" />
           Settings
         </Link>
-        
+
         <div className="flex items-center gap-3 px-3 py-3 mt-3">
           {/* Mock Avatar */}
           <div className="w-8 h-8 rounded-full border border-outline-variant/50 bg-surface-container flex items-center justify-center text-sm font-bold">
