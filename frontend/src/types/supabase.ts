@@ -17,6 +17,8 @@ export interface Database {
           agents_assigned: string[] | null
           efficiency: number | null
           last_modified: string
+          description: string | null
+          task_definition: string | null
         }
         Insert: {
           id?: string
@@ -25,6 +27,8 @@ export interface Database {
           agents_assigned?: string[] | null
           efficiency?: number | null
           last_modified?: string
+          description?: string | null
+          task_definition?: string | null
         }
         Update: {
           id?: string
@@ -33,6 +37,8 @@ export interface Database {
           agents_assigned?: string[] | null
           efficiency?: number | null
           last_modified?: string
+          description?: string | null
+          task_definition?: string | null
         }
         Relationships: []
       }

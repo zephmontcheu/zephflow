@@ -6,7 +6,7 @@ import LiveStream from "./LiveStream";
 
 export default async function DashboardPage() {
   const supabase = await createClient();
-  
+
   // Fetch user for Welcome Header
   const { data: { user } } = await supabase.auth.getUser();
   const userName = user?.user_metadata?.full_name || user?.email?.split('@')[0] || "User";
@@ -52,26 +52,7 @@ export default async function DashboardPage() {
         <LiveStream initialEvents={initialEvents} />
       </div>
 
-      {/* Quick Actions Mobile (Hidden on Desktop) */}
-      <div className="flex md:hidden gap-sm mt-md">
-        <button className="flex-1 gradient-bg-electric text-on-primary font-label-caps text-label-caps py-sm px-md rounded-full shadow-sm text-center">
-          Launch Task
-        </button>
-        <button className="flex-1 glass-panel text-primary font-label-caps text-label-caps py-sm px-md rounded-full text-center">
-          Create Agent
-        </button>
-      </div>
 
-      {/* Floating Actions Desktop (Hidden on Mobile) */}
-      <div className="hidden md:flex fixed bottom-xl right-xl gap-sm z-50">
-        <button className="glass-panel text-primary font-label-caps text-label-caps py-sm px-lg rounded-full shadow-sm hover:bg-surface-container-low transition-colors duration-200">
-          Create Agent
-        </button>
-        <button className="gradient-bg-electric text-on-primary font-label-caps text-label-caps py-sm px-lg rounded-full shadow-[0_8px_24px_rgba(42,129,255,0.4)] hover:scale-[0.98] transition-transform duration-200 flex items-center gap-xs">
-          <span className="material-symbols-outlined text-[18px]">bolt</span>
-          Launch New Task
-        </button>
-      </div>
     </main>
   );
 }

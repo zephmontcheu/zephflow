@@ -15,7 +15,11 @@ export default function DashboardLayout({
         <div className="absolute top-[-10%] right-[-5%] w-[40%] h-[40%] rounded-full bg-electric-aura-start/5 blur-[100px] pointer-events-none" />
         <div className="absolute bottom-[-10%] left-[20%] w-[30%] h-[30%] rounded-full bg-sunset-vibe-start/5 blur-[100px] pointer-events-none" />
 
-        <Header />
+        <Header 
+          title="Dashboard"
+          subtitle="Overview of your autonomous workflows."
+          showNewProjectButton={false}
+        />
 
         {/* Scrollable Content Canvas */}
         <div className="flex-1 overflow-y-auto px-10 py-10 scrollbar-thin scrollbar-thumb-white/10">

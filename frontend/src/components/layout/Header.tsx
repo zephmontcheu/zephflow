@@ -4,12 +4,22 @@ import { Bell, Plus } from "lucide-react";
 
 import { ThemeToggle } from "@/components/ThemeToggle";
 
-export default function Header() {
+interface HeaderProps {
+  title?: string;
+  subtitle?: string;
+  showNewProjectButton?: boolean;
+}
+
+export default function Header({
+  title = "Projects",
+  subtitle = "Manage and monitor your active autonomous workflows.",
+  showNewProjectButton = true
+}: HeaderProps) {
   return (
     <header className="h-[100px] flex-shrink-0 flex items-center justify-between px-10 border-b border-outline-variant/10 bg-surface/80 backdrop-blur-md z-10 sticky top-0">
       <div>
-        <h1 className="text-4xl font-extrabold tracking-tight text-primary">Projects</h1>
-        <p className="text-base text-muted-slate mt-1">Manage and monitor your active autonomous workflows.</p>
+        <h1 className="text-4xl font-extrabold tracking-tight text-primary">{title}</h1>
+        <p className="text-base text-muted-slate mt-1">{subtitle}</p>
       </div>
       
       <div className="flex items-center gap-6">
@@ -18,10 +28,12 @@ export default function Header() {
           <Bell className="w-5 h-5" />
           <span className="absolute top-2 right-2 w-2 h-2 rounded-full bg-sunset-vibe-start border border-surface"></span>
         </button>
-        <Link href="/projects/new" className="btn-gradient-aura text-white text-base font-medium px-6 py-3 rounded-xl hover:scale-[1.02] transition-all duration-200 flex items-center gap-2">
-          <Plus className="w-5 h-5" />
-          New Project
-        </Link>
+        {showNewProjectButton && (
+          <Link href="/projects/new" className="btn-gradient-aura text-white text-base font-medium px-6 py-3 rounded-xl hover:scale-[1.02] transition-all duration-200 flex items-center gap-2">
+            <Plus className="w-5 h-5" />
+            New Project
+          </Link>
+        )}
       </div>
     </header>
   );

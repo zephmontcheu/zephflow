@@ -2,11 +2,13 @@
 
 import { createClient } from "@/utils/supabase/server";
 
-export async function createProject(name: string, _description?: string, _taskDefinition?: string) {
+export async function createProject(name: string, description?: string, taskDefinition?: string) {
   const supabase = await createClient();
 
   const { data, error } = await supabase.from('projects').insert({
     name,
+    description: description || null,
+    task_definition: taskDefinition || null,
     status: 'Active',
     agents_assigned: [],
     efficiency: null,

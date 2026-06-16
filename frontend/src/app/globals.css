@@ -112,3 +112,45 @@ body {
   border: 0.5px solid var(--color-glass-border, rgba(255, 255, 255, 0.4));
   box-shadow: 0 4px 30px rgba(29, 29, 31, 0.05);
 }
+
+/* New specific utility classes for Create Project page */
+.glass-panel-1 {
+  background: color-mix(in srgb, var(--bg-surface) 70%, transparent);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 0.5px solid var(--border-glass);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+.glass-panel-2 {
+  background: color-mix(in srgb, var(--bg-surface) 90%, transparent);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 0.5px solid var(--border-glass);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+.input-glass {
+  background: color-mix(in srgb, var(--bg-surface) 50%, transparent);
+  border: 1px solid var(--border-outline);
+  transition: all 0.3s ease;
+}
+.input-glass:focus {
+  outline: none;
+  background: linear-gradient(var(--bg-surface), var(--bg-surface)) padding-box,
+              linear-gradient(to right, var(--color-electric-aura-start), var(--color-electric-aura-end)) border-box;
+  border: 1px solid transparent;
+  box-shadow: 0 0 15px rgba(42, 129, 255, 0.1);
+}
+.btn-gradient {
+  background: linear-gradient(to right, var(--color-sunset-vibe-start), var(--color-sunset-vibe-end));
+  box-shadow: 0 4px 15px rgba(249, 115, 22, 0.2);
+}
+.chip-active {
+  background: linear-gradient(to right, rgba(42, 129, 255, 0.1), rgba(168, 85, 247, 0.1));
+  border: 1px solid rgba(42, 129, 255, 0.3);
+  color: var(--color-primary);
+}
+.chip-inactive {
+  background: color-mix(in srgb, var(--bg-surface) 50%, transparent);
+  border: 1px solid var(--border-outline);
+  color: var(--color-on-surface-variant);
+}

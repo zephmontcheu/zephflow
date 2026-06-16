@@ -73,7 +73,8 @@ const config: Config = {
           'xl': '0.75rem',
           'full': '9999px',
           '2xl': '1rem',
-          '3xl': '2rem'
+          '3xl': '1.5rem',
+          '4xl': '2rem'
       },
       'spacing': {
           'xl': '64px',
