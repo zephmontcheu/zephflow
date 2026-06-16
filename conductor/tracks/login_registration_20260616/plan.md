@@ -40,3 +40,6 @@
 - [ ] Task: Cross-Agent Reviews
     - [ ] Trigger Security/Quality agent review.
     - [ ] Trigger Specification Validator review.
+
+## Phase 6: Review Fixes
+- [x] Task: Apply review suggestions 3a0f2a2
