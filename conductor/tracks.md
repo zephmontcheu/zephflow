@@ -24,5 +24,10 @@
 
 ---
 
-- [ ] **Track: the theme toggle button should only to switch form dark-light and light-dark**
+- [~] **Track: the theme toggle button should only to switch form dark-light and light-dark**
 *Link: [./tracks/binary_theme_toggle_20260616/](./tracks/binary_theme_toggle_20260616/)*
+
+---
+
+- [ ] **Track: in the dark mode the page dashboard does nt look right**
+*Link: [./tracks/dashboard_darkmode_20260616/](./tracks/dashboard_darkmode_20260616/)*
