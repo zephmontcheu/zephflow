@@ -14,5 +14,5 @@
 
 ---
 
-- [ ] **Track: implement a toggle to switch from light to dark modus**
+- [x] **Track: implement a toggle to switch from light to dark modus**
 *Link: [./tracks/theme_toggle_20260616/](./tracks/theme_toggle_20260616/)*
