@@ -46,83 +46,33 @@ describe('ThemeToggle', () => {
       expect(screen.getByRole('button', { name: /toggle theme/i })).toBeInTheDocument();
     });
 
-    it('renders Moon icon when resolvedTheme is dark', () => {
+    it('renders an SVG icon inside the button', () => {
       renderWithTheme('dark');
-      const btn = screen.getByRole('button', { name: /toggle theme/i });
-      // Lucide renders an SVG inside the button; for dark mode it's the Moon icon
-      expect(btn.querySelector('svg')).toBeInTheDocument();
-    });
-
-    it('renders Sun icon when resolvedTheme is light', () => {
-      renderWithTheme('light');
       const btn = screen.getByRole('button', { name: /toggle theme/i });
       expect(btn.querySelector('svg')).toBeInTheDocument();
     });
   });
 
-  describe('dropdown open/close', () => {
-    it('dropdown is hidden by default', () => {
-      renderWithTheme('dark');
-      expect(screen.queryByRole('button', { name: /^light$/i })).not.toBeInTheDocument();
-    });
-
-    it('opens dropdown on toggle button click', async () => {
-      const user = userEvent.setup();
-      renderWithTheme('dark');
-      await user.click(screen.getByRole('button', { name: /toggle theme/i }));
-      expect(screen.getByRole('button', { name: /^light$/i })).toBeInTheDocument();
-      expect(screen.getByRole('button', { name: /^dark$/i })).toBeInTheDocument();
-      expect(screen.getByRole('button', { name: /^system$/i })).toBeInTheDocument();
-    });
-
-    it('closes dropdown after clicking an option', async () => {
-      const user = userEvent.setup();
-      renderWithTheme('dark');
-      await user.click(screen.getByRole('button', { name: /toggle theme/i }));
-      await user.click(screen.getByRole('button', { name: /^light$/i }));
-      expect(screen.queryByRole('button', { name: /^light$/i })).not.toBeInTheDocument();
-    });
-
-    it('closes dropdown when clicking outside (backdrop)', async () => {
-      const user = userEvent.setup();
-      renderWithTheme('dark');
-      await user.click(screen.getByRole('button', { name: /toggle theme/i }));
-      // The backdrop is a fixed div — clicking it fires onClick={() => setIsOpen(false)}
-      const backdrop = document.querySelector('div.fixed.inset-0');
-      expect(backdrop).toBeInTheDocument();
-      await user.click(backdrop!);
-      expect(screen.queryByRole('button', { name: /^light$/i })).not.toBeInTheDocument();
-    });
-  });
-
-  describe('theme selection', () => {
-    it('selecting "Dark" calls setTheme with "dark"', async () => {
+  describe('theme toggling', () => {
+    it('toggles from light to dark', async () => {
       const user = userEvent.setup();
       renderWithTheme('light');
-      await user.click(screen.getByRole('button', { name: /toggle theme/i }));
-      await user.click(screen.getByRole('button', { name: /^dark$/i }));
+      
+      const btn = screen.getByRole('button', { name: /toggle theme/i });
+      await user.click(btn);
+      
       // The dark class should be applied to document root
       expect(document.documentElement.classList.contains('dark')).toBe(true);
     });
 
-    it('selecting "Light" calls setTheme with "light"', async () => {
+    it('toggles from dark to light', async () => {
       const user = userEvent.setup();
       renderWithTheme('dark');
-      await user.click(screen.getByRole('button', { name: /toggle theme/i }));
-      await user.click(screen.getByRole('button', { name: /^light$/i }));
+      
+      const btn = screen.getByRole('button', { name: /toggle theme/i });
+      await user.click(btn);
+      
       expect(document.documentElement.classList.contains('light')).toBe(true);
-    });
-
-    it('selecting "System" applies a resolved class based on OS preference', async () => {
-      const user = userEvent.setup();
-      renderWithTheme('dark');
-      await user.click(screen.getByRole('button', { name: /toggle theme/i }));
-      await user.click(screen.getByRole('button', { name: /^system$/i }));
-      // After setting system, a class (dark or light) should still be on the root
-      const hasSomeTheme =
-        document.documentElement.classList.contains('dark') ||
-        document.documentElement.classList.contains('light');
-      expect(hasSomeTheme).toBe(true);
     });
   });
 });
