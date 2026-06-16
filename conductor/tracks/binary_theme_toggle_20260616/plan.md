@@ -19,4 +19,5 @@
     - [ ] Run test suite (`npm run test`) to ensure no regressions.
     - [ ] Run linter (`npm run lint`).
     - [ ] Trigger cross-agent reviews (Security/Quality, Spec Validator).
+- [x] Task: Git Commit
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Testing & Review' (Protocol in workflow.md)
